@@ -1,3 +1,5 @@
+# 網站架構
+
 [開源星手村網站](https://openstartervillage.ocf.tw/)是由Decap CMS (Netlify CMS)編輯後經由nextjs生成。同時支援i18n，目前支援語系為zh-tw與en，預設語系為zh-tw。
 
 網站由下面幾個頁面組成
