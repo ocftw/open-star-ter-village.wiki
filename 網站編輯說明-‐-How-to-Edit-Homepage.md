@@ -34,6 +34,7 @@
 4. 增加卡片的標籤（可多選）。開放政府專案即加上`開放政府`、基礎專案卡即加上`基礎`、專案需求有公務員即加上`公務員`、專案需求有工程師即加上`工程師`，以此類推。
 <img width="1840" alt="Screenshot 2023-07-15 at 21 10 00" src="https://github.com/ocftw/open-star-ter-village/assets/1487883/bd155305-b9b7-4faf-b90c-e03b7f91e14a">
 5. 編輯卡片內容。**注意：卡片內容中的參考連結，請用markdown中的list item條列！**
+> 目前內容編輯區塊無法輸入中文日文等方塊字，請先在其他地方打好文字再貼進來。Decap CMS團隊預計近期內會修掉這個問題。
 <img width="1840" alt="Screenshot 2023-07-15 at 21 19 18" src="https://github.com/ocftw/open-star-ter-village/assets/1487883/aaaf9fc1-09d2-45ee-89f7-2a6aa21c8eb3">
 
 6. 點選左上角 Save 完成。確認完成後，將卡片切換到in review階段。
