@@ -17,7 +17,16 @@
 
 ### 介面基本介紹
 1. 選擇編輯語言
+
 ![未命名設計](https://github.com/ocftw/open-star-ter-village/assets/147190855/301262de-03de-4151-a5b2-80b57e60fe7f)
+
+2. 預覽選項
+
+(1) 同步編輯其他語言 / 預覽網站畫面
+  (2) 開啟 / 關閉網站預覽畫面
+  (3) 開啟 / 關閉左右側同步滾動
+
+![1 (1)](https://github.com/ocftw/open-star-ter-village/assets/147190855/bf800d3f-5b26-45ec-8344-d367b8412981)
 
 ### 首頁
 
