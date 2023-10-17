@@ -15,6 +15,10 @@
 
 > 如果無法登入後台管理，請洽專案管理員 claire[at]ocf.tw 或 @ben196888
 
+### 介面基本介紹
+1. 選擇編輯語言
+![未命名設計](https://github.com/ocftw/open-star-ter-village/assets/147190855/301262de-03de-4151-a5b2-80b57e60fe7f)
+
 ### 首頁
 
 首頁還無法由CMS後台增修
