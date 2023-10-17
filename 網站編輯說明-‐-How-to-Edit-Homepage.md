@@ -28,9 +28,18 @@
 
 ![1 (1)](https://github.com/ocftw/open-star-ter-village/assets/147190855/bf800d3f-5b26-45ec-8344-d367b8412981)
 
-### 首頁
+3. 選擇儲存後的狀態（按下 Save 才會保留變更！）
 
-首頁還無法由CMS後台增修
+![桌遊網站編輯教學](https://github.com/ocftw/open-star-ter-village/assets/147190855/c29be6a4-43a8-4691-b540-2be9793a61fe)
+
+### 首頁
+1. 新增 / 更改首頁內容
+- (1) 新增首頁區塊
+- (2) 展開區塊內容
+- (3) 拖曳變更區塊順序
+- (4) 刪除區塊
+
+![桌遊網站編輯教學 (1)](https://github.com/ocftw/open-star-ter-village/assets/147190855/65da83f9-1695-468e-afd9-b42e548785cc)
 
 ### 活動頁
 
