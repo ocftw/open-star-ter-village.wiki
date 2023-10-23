@@ -32,7 +32,7 @@
 
 ![桌遊網站編輯教學](https://github.com/ocftw/open-star-ter-village/assets/147190855/c29be6a4-43a8-4691-b540-2be9793a61fe)
 
-### 首頁 / 資源頁
+### 首頁 / 資源頁 / 卡片頁引導文字
 1. 新增 / 更改首頁內容
     - (1) 新增首頁區塊
     - (2) 展開區塊內容
@@ -41,7 +41,7 @@
 
 ![桌遊網站編輯教學 (1)](https://github.com/ocftw/open-star-ter-village/assets/147190855/65da83f9-1695-468e-afd9-b42e548785cc)
 
-### 卡片頁
+### 卡片頁卡片內容
 
 #### 增加/修改卡片
 
