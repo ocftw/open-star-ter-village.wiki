@@ -4,9 +4,9 @@
 
 網站由下面幾個頁面組成
 - [首頁](https://openstartervillage.ocf.tw/)
-- [活動頁](https://openstartervillage.ocf.tw/campaign/)
-- [卡片頁](https://openstartervillage.ocf.tw/cards/)（建制中）
-- 說明頁（建制中）
+- <del>[活動頁](https://openstartervillage.ocf.tw/campaign/)</del> （以併入資源頁）
+- [卡片頁](https://openstartervillage.ocf.tw/cards/)
+- [資源頁](https://openstartervillage.ocf.tw/resource/)
 - [後台管理頁](https://openstartervillage.ocf.tw/admin/)
 
 ## 編輯頁面
