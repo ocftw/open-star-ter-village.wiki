@@ -51,4 +51,4 @@ Platform links:
 
 > The webapp was built from scratch with boardgame.io and React. It was served on Heroku. However, Heroku charges for the server and it is not a good fit for the open-source project. We are looking for an alternative platform to host the webapp.
 
-Webapp project roadmap: [Webapp Roadmap](./webapp/ROADMAP)
+Webapp project roadmap: [Webapp Roadmap](./Webapp-Roadmap)
