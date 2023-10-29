@@ -9,6 +9,7 @@ This is the living document capture the current area of focus, and what needs to
 
 - [x] Create a prototype of the game
 - [x] Create an online prototype of the game
+- [x] Create a POC official website
 
 ### Google Spreadsheet Prototype
 
@@ -17,7 +18,14 @@ Online prototype link: [OpenStarTerVillage - Google Spreadsheet](https://docs.go
 ## Stage 2 - Produce a MVP (ongoing)
 
 - [x] Create a MVP of the game
+- [x] Create an official website (homepage)
 - [ ] Create an online MVP of the game _[help needed]_, _[T]_
+
+### Official website
+
+The official website, as known as homepage, is launched in [https://openstartervillage.ocf.tw/].
+
+Official website roadmap: [Homepage Roadmap](./Homepage-Roadmap)
 
 ### Third party platform
 
