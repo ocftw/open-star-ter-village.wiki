@@ -1,59 +1,71 @@
 # Webapp
 
-**Help needed - Heroku charged for the server and it is not a good fit for the open-source project. We are looking for an alternative platform to host the webapp.**
+**Assistance Needed - Heroku billed for the server, which is not suitable for the open-source project. We are searching for an alternative platform to host the webapp.**
 
-## First release
+## First Release
+
+<details>
+<summary>
 
 ### Host Open Star Ter Village
 
-- [x] serve client build
-- [x] refactor build folder under webapp/build
-  - [x] copy client build
-  - [x] copy server build and host both client pages and api requests
-- [x] deploy to heroku
-- [x] user can see the "click-to-deploy" button on the readme file when landed in the project
-  - [x] user can see the "click-to-deploy" button on the readme file with comprehensive information of the webapp project
-  - [x] As a developer, I would like to understand how the heroku works with Open Star Ter Village webapp project
+</summary>
 
-#### implementation
+- [x] Serve the client build
+- [x] Refactor the build folder under webapp/build
+  - [x] Copy the client build
+  - [x] Copy the server build and host both client pages and API requests
+- [x] Deploy to Heroku
+- [x] Users can see the "click-to-deploy" button on the readme file when they land on the project
+  - [x] Users can see the "click-to-deploy" button on the readme file with comprehensive information about the webapp project
+  - [x] As a developer, I would like to understand how Heroku works with the Open Star Ter Village webapp project
 
-- [x] heroku single application deployment
+#### Implementation
+
+- [x] Heroku single application deployment
 
 #### End A Game
 
-- [ ] Assume first player is Game Master who can end the current game _[T]_
+- [ ] Assume the first player is Game Master who can end the current game _[In Progress]_
 - [x] Replace Local game with Server game
 
-### Basic game logics
+</details>
+
+<details>
+<summary>
+
+### Basic Game Logics
+
+</summary>
 
 - [x] Victory points
 - [x] Action points
-- [x] Action can be executed only once (mirrored action can bypass it)
-- [ ] Player closed project may score extra victory points
-- [ ] Migrate settle phase into action stage. Projects are immediately closed when they reach the requirements. Then Remove Settle phase.
+- [x] Actions can be executed only once (mirrored actions can bypass it)
+- [ ] Players who closed projects may score extra victory points
+- [ ] Migrate the settle phase into the action stage. Projects are immediately closed when they reach the requirements. Then Remove Settle phase.
 - [ ] Activate and deactivate Event cards
-- [ ] End game
+- [ ] End the game
 
 #### Action Stage
 
 - [x] Play Project cards
   - [x] Basic play function
   - [x] Fill in jobs
-  - [x] Play Job card with Project card (validate, check eligible included)
-  - [x] Reduce player action point (validate, check eligible included)
-  - [x] Reduce player worker token (validate, check eligible included)
-  - [ ] Player play project card may score victory points
+  - [x] Play Job cards with Project cards (validate, check eligibility included)
+  - [x] Reduce player action points (validate, check eligibility included)
+  - [x] Reduce player worker tokens (validate, check eligibility included)
+  - [ ] Players who play project cards may score victory points
 - [x] Play Job cards
-  - [x] basic play function
-  - [x] Play Job card on an Active project (includes validation and eligibility check)
-  - [x] Deduct player action point (includes validation and eligibility check)
-  - [x] Deduct player worker token (includes validation and eligibility check)
-  - [ ] Recruit two ppl once (in the basic rule)
-- [x] contribute owned projects
-  - [x] basic play function
+  - [x] Basic play function
+  - [x] Play Job cards on an Active project (includes validation and eligibility check)
+  - [x] Deduct player action points (includes validation and eligibility check)
+  - [x] Deduct player worker tokens (includes validation and eligibility check)
+  - [ ] Recruit two people at once (in the basic rule)
+- [x] Contribute owned projects
+  - [x] Basic play function
   - [ ] Contribute Owned projects value adjustment
-- [x] contribute joined projects
-  - [x] basic play function
+- [x] Contribute joined projects
+  - [x] Basic play function
   - [ ] Contribute Joined projects value adjustment
 - [x] Remove and refill job cards
 - [ ] Mirror
@@ -136,25 +148,25 @@ function refillProject(): void {}
 function refillAndEnd(G: G, ctx: ctx): void;
 ```
 
-#### Unit tests
+#### Unit Tests
 
-- [ ] Find a proper game-flows and integration tests btw different game states _[T]_
+- [ ] Find proper game flows and integration tests between different game states _[In Progress]_
   - [ ] Survey boardgame.io unit tests use cases
-  - [ ] Find solution and proposal
+  - [ ] Find solutions and proposals
 
 #### User Interface / User Experience
 
-![wireframe.png](./wireframe.png)
+![Wireframe](./wireframe.png)
 
-- [x] Design UI flow scratch
-  - references as follows
-  - [stone age](https://boardgamearena.com/gamepanel?game=stoneage)
-  - [pandemic](https://boardgamearena.com/gamepanel?game=pandemic)
-  - [agricola](https://boardgamearena.com/gamepanel?game=agricola)
+- [x] Design UI flow from scratch
+  - References as follows
+  - [Stone Age](https://boardgamearena.com/gamepanel?game=stoneage)
+  - [Pandemic](https://boardgamearena.com/gamepanel?game=pandemic)
+  - [Agricola](https://boardgamearena.com/gamepanel?game=agricola)
 - [x] Decide Styling tools
 
-  Note: Principle component guildline is fully decouple the styling component with layout components.
-  eg. ProjectCard (layout logic) depends on Card (Component with styles)
+  Note: The principle component guideline is to fully decouple the styling component from layout components.
+  e.g., ProjectCard (layout logic) depends on Card (Component with styles)
 
   - Tailwind: We would love to try new things (Fancier :rocket:)
   - Styled component: We would love to try new things (Classic :tada:)
@@ -162,11 +174,11 @@ function refillAndEnd(G: G, ctx: ctx): void;
   - ~~Material UI~~
   - ~~Boostrap~~
 
-  Highly customised is our two project directions so Material UI and Bootstrap are not fit in our roadmap
+  Highly customized is our two project directions, so Material UI and Bootstrap are not fit in our roadmap
 
 - [x] Design client folder structure
 
-  1. feature + style
+  1. Feature + Style
 
   - src/
     - features/
@@ -179,7 +191,7 @@ function refillAndEnd(G: G, ctx: ctx): void;
       - CardHorizontal
       - ?ResourceCard.styled.jsx
 
-  2. feature
+  2. Feature
 
   - src/
     - features/
@@ -191,17 +203,24 @@ function refillAndEnd(G: G, ctx: ctx): void;
         - ProjectCard.styled.jsx
       - EventCard/
 
-  Folders should be structured by features (scenario 2) but it is viable to have common styled components such as Button, Tab, or Input collected in the common folder (styled foder in scenario 1).
+  Folders should be structured by features (scenario 2), but it is viable to have common styled components such as Button, Tab, or Input collected in the common folder (styled folder in scenario 1).
 
 - [x] Header
 - [x] Table
   - [x] Table Layout
-  - [x] Projct Card (read)
-- [ ] Play Project cards _[T]_
+  - [x] Project Card (read)
+- [ ] Play Project cards _[In Progress]_
 - [ ] Play Job cards
-- [ ] Contribute the projects
+- [ ] Contribute to the projects
+
+</details>
+
+<details>
+<summary>
 
 ### Apply New Rules
+
+</summary>
 
 - [x] Decouple Job and Force cards in Player Hand
 - [x] Split Job and Force cards deck
@@ -210,17 +229,27 @@ function refillAndEnd(G: G, ctx: ctx): void;
 // inner function
 function refillProject(): void {}
 function refillJob(): void {}
+
+
 function refillForce(): void {}
 ```
 
-- [x] Move Job cards from Player Hand to Table
-- [x] Refactor project cards
-- [x] Add victory points
-- [x] Refactor worker token on project card
-- [x] Remove goal cards
-- [x] Remove force cards from main game
+#### Move Job cards from Player Hand to Table
 
-### Advanced game logics
+- [ ] Refactor project cards
+- [ ] Add victory points
+- [ ] Refactor worker tokens on project cards
+- [ ] Remove goal cards
+- [ ] Remove force cards from the main game
+
+</details>
+
+<details>
+<summary>
+
+### Advanced Game Logics
+
+</summary>
 
 - [ ] Apply Basic Rule and Advanced Rule
 - [ ] Build Open Star Tree
@@ -229,7 +258,14 @@ function refillForce(): void {}
 
 - [ ] Growth Open Star Tree
 
+</details>
+
+<details>
+<summary>
+
 ### Expansions
+
+</summary>
 
 #### Core Logic
 
@@ -253,12 +289,14 @@ function discardForceCards(G: G, ctx: ctx, forceIndices: number[]): void;
 function refillForce(): void {}
 ```
 
-## Tech improvement
+</details>
 
-### dependency upgrade
+## Tech Improvement
 
-1. upgrade React 18 + Chakra UI 2
+### Dependency Upgrade
 
-### Merge homepage branch to main branch
+1. Upgrade React 18 + Chakra UI 2
+
+### Merge Homepage Branch to Main Branch
 
 Unify the tech stack
