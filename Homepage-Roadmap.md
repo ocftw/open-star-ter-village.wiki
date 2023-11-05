@@ -1,65 +1,74 @@
 # Homepage Roadmap
 
-## CMS integration
+## CMS Integration
 
-### Stage 1
+### Stage 4 (Future Plan)
 
-1. [x] Integrate <del>Netlify</del> Decap CMS 
-2. [x] Writers are able to add/update/delete project cards and their details in Mandarin 
-3. [x] Writers are able to add/update/delete project cards and their details in English
+**Objective:** Enhance CMS capabilities for advanced content management.
 
-#### Editor flow
+1. Writers are able to create new pages.
+2. Writers are able to add blog posts and testimonies.
+
+### Stage 3 (Completed)
+
+**Objective:** Enable writers to manage posts in Mandarin & English and add/update Resource pages in both languages.
+
+### Stage 2 (Completed)
+
+**Objective:** Allow writers to add/update/delete job and event cards in Mandarin & English. Also, permit updates and deletions of the homepage in both languages.
+
+### Stage 1 (Completed)
+
+**Objective:** Integrate <del>Netlify</del> Decap CMS. Writers can now add/update/delete project cards and their details in Mandarin and English.
+
+**Editor Flow**
 
 ```mermaid
 graph LR
     E[Editor] -->|Decaf CMS UI| ANC[Add new card] --> |Save| G[Git repo]
 ```
 
-Finished by Netlify CMS integration.
+Completed with Netlify CMS integration.
 
-#### Website genration flow
+**Website Generation Flow**
 
 ```mermaid
 graph LR
     G[Git repo] --> |Read file| P[Card Parser] --> |Generate Props| CP[Card Page]
 ```
 
-##### TODO
+**TODO**
 
-1. [x] Create Card parser to parse Markdown file to props for Card Page.
+1. [x] Create a Card parser to convert Markdown files into props for Card Page.
 
-- team will propose at least two solutions
-- Discuss and choose one
+   - The team will propose at least two solutions.
+   - Discuss and choose one.
 
-2. [x] Design Card Page and scratch wireframe. As a reference, see the original [google site](https://sites.google.com/ocf.tw/openstarter/Game-Cards/)
-3. [x] Create Card Page and reuse most of the Component from the project.
+2. [x] Design Card Page and create a wireframe. For reference, see the original [Google site](https://sites.google.com/ocf.tw/openstarter/Game-Cards/).
 
-### Stage 2
+3. [x] Create Card Page and reuse most components from the project.
 
-1. [x] Writers are able to add/update/delete job cards in Mandarin & English
-2. [x] Writers are able to add/update/delete event cards in Mandarin & English
-3. [x] Writers are able to update/delete home page in Mandarin
-4. [x] Writers are able to update/delete home page in English
+## Download Materials
 
 ### Stage 3
 
-1. [x] Writers are able to add/update/delete posts in Mandarin & English
-2. [x] Writers are able to add/update Resource page in Mandarin & English
+**Objective (Future Plan):**
 
-## Download materials
-
-### Stage 1
-
-[x] As a creator, I would like to notice downloaders how to use/fork the game materials so that our copyright will be persisted.
-[x] As a creator, I would like to announce how to use/fork the game materials so that our copyright will be persisted.
-[x] As a player, I would like to download the boardgames materials so that I can print out and play.
+- In the future, enable fork game designers to fork their rules and share them with the community.
 
 ### Stage 2
 
-[x] As a educator, I would like share my boardgame use cases to other educators in the community.
-[x] As a open source interested ppl, I would like to find a mentor so that I can join the OOS community easily.
-[ ] Long for future: create open source community invitation form on website for ppl interested in open source community. OCF staff will organise their contact information and match the open source community mentor to them
+**Objective (Future Plan):**
 
-### Stage 3
+- Allow educators to share their board game use cases with others in the community.
+- Facilitate open-source enthusiasts in finding mentors to ease their entry into the OOS community.
 
-[ ] Long for future: As a fork game designer, I would like to fork my rule and share to the community.
+- Future Prospect: Create an open-source community invitation form on the website for people interested in joining the open-source community. OCF staff will organize their contact information and match them with open-source community mentors.
+
+### Stage 1 (Completed)
+
+**Objective:**
+
+- As a creator, notify downloaders on how to use/fork the game materials to preserve copyright.
+- As a creator, announce how to use/fork the game materials to preserve copyright.
+- As a player, provide the option to download board game materials for printing and playing.
