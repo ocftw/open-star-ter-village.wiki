@@ -106,25 +106,28 @@ stateDiagram-v2
 ## 卡片頁卡片內容
 
 ### 增加或修改卡片
-
 1. 在 Cards collection panel 下選擇要修改的卡片或點選 "New Card"
 
-![選擇要修改的卡片](https://github.com/ocftw/open-star-ter-village/assets/1487883/9c42de48-39fa-4dce-8e03-bc07db73472e)
+ <img width="1552" alt="截圖 2024-06-26 下午12 05 18" src="https://github.com/ocftw/open-star-ter-village/assets/147190855/7c09d136-a080-4eb7-8d4d-47b240ac4de1">
 
 2. 編輯標題和簡述（Title & Description）
 
 3. 選擇卡片種類。專案卡選擇 "專案"、人力卡選擇 "人力"、事件卡選擇 "事件"
 
-![選擇卡片種類](https://github.com/ocftw/open-star-ter-village/assets/1487883/ce9fc043-e06d-423f-a5a1-8090e8ddf4f9)
+<img width="1552" alt="截圖 2024-06-26 下午12 26 27" src="https://github.com/ocftw/open-star-ter-village/assets/147190855/a997f321-62a5-487f-9e58-6910f0f39691">
 
 4. 增加卡片的標籤（可多選）。開放政府專案可加上 "開放政府"、基礎專案卡可加上 "基礎"、專案需求有公務員可加上 "公務員"、專案需求有工程師可加上 "工程師"，以此類推。
 
-![增加卡片標籤](https://github.com/ocftw/open-star-ter-village/assets/1487883/bd155305-b9b7-4faf-b90c-e03b7f91e14a)
+<img width="1552" alt="截圖 2024-06-26 下午12 29 11" src="https://github.com/ocftw/open-star-ter-village/assets/147190855/8f8cb30c-8603-40f7-8c6e-1b4e40b2f6a9">
 
 5. 編輯卡片內容。
 
-![編輯卡片內容](https://github.com/ocftw/open-star-ter-village/assets/1487883/aaaf9fc1-09d2-45ee-89f7-2a6aa21c8eb3)
+<img width="1552" alt="截圖 2024-06-26 下午12 31 44" src="https://github.com/ocftw/open-star-ter-village/assets/147190855/0225cd13-1c11-4ad4-8476-f60486f4a13f">
 
 **注意：卡片內容中的參考連結請使用 Markdown 中的 list item 進行條列！**
 
 6. 點選左上角的 "Save" 完成。確認完成後，將卡片切換到 "in review" 階段。
+
+<img width="1552" alt="截圖 2024-06-26 下午12 41 58" src="https://github.com/ocftw/open-star-ter-village/assets/147190855/9c380a9a-28b5-4e4e-b3f2-b913d42fd84d">
+<img width="1552" alt="截圖 2024-06-26 下午12 42 25" src="https://github.com/ocftw/open-star-ter-village/assets/147190855/8b1b19a8-45e1-47c2-8732-8cb00982818a">
+
