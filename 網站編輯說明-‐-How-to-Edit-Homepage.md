@@ -112,6 +112,8 @@ stateDiagram-v2
 
 2. 編輯標題和簡述（Title & Description）
 
+<img width="1552" alt="截圖 2024-06-26 下午12 46 11" src="https://github.com/ocftw/open-star-ter-village/assets/147190855/67a2665e-2f7e-43e8-a51c-7683c727ad09">
+
 3. 選擇卡片種類。專案卡選擇 "專案"、人力卡選擇 "人力"、事件卡選擇 "事件"
 
 <img width="1552" alt="截圖 2024-06-26 下午12 26 27" src="https://github.com/ocftw/open-star-ter-village/assets/147190855/a997f321-62a5-487f-9e58-6910f0f39691">
